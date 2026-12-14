@@ -1,22 +1,102 @@
-### Naveen Kumar M E
+<div align="center">
 
-**AI & Backend Systems Engineer** · Tamil Nadu, India
+  # 💫 Hi there, I'm Naveen Kumar M E
+  
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Software%20Engineer;Backend%20Systems%20Architect;AI%20%26%20Automation%20Enthusiast;Astrophile" alt="Typing SVG" />
+  </a>
 
-Building local-first AI workflows, scalable backend services, and automated cloud infrastructure.
+  <br><br>
 
-#### Featured Engineering Work
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naveen-kumar-m-e-07b87b326)
+  [![Google Developer](https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://g.dev/naveenatgdg)
+  [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/naveenkumarme)
+  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naveencmy)
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_epicnavtales)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nks3244587@gmail.com)
 
-- **[Office_Assistant](https://github.com/naveencmy/Office_Assistant)** — Local-first bilingual (Tamil/English) administrative AI assistant engineered for the Erode District Collectorate to automate document summarization and grievance triage.
-- **[AEGIS](https://github.com/naveencmy/AEGIS)** — On-premise GenAI threat-intelligence platform for SOC analysts, delivering source-cited CVE and MITRE ATT&CK analysis without external data leakage.
-- **[TransitOps](https://github.com/naveencmy/Transitops_V0.1)** — Full-lifecycle fleet management and dispatch engine built on Odoo, integrating driver operations, maintenance triggers, and fuel telemetry.
-- **[DayFlow HRMS](https://github.com/naveencmy/dayflow_v0.1)** — Role-based HR operations platform handling RBAC permissions, leave approval state machines, and payroll reporting.
+</div>
 
-#### Core Stack
+<br>
 
-- **Languages:** Python, Java, TypeScript, SQL
-- **AI & Data:** RAG Pipelines, PaddleOCR, ADK / Agentic Workflows, BigQuery
-- **Backend & Cloud:** Node.js, Odoo ERP, GCP, Terraform, Docker, Linux
+### About Me
 
-#### Connect
+I am a **Software Engineer** and **Computer Science student** passionate about building foundational backend systems, API design, and automated cloud workflows. 
 
-[Portfolio](https://heyitsnaveen.site) · [LinkedIn](https://www.linkedin.com/in/naveen-kumar-m-e-07b87b326) · [Email](mailto:nks3244587@gmail.com)
+-  **Focus Areas:** Scalable Backend Architecture, Microservices, and AI Workflows.
+-  **Core Tech:** Java, Python, Node.js, Cloud Architectures.
+-  **Goal:** Bridging intelligent engineering with seamless, scalable end-user experiences.
+
+> *"Push limits beyond boundaries."*
+
+---
+
+### 🌐 Verified Developer Ecosystem
+
+<div align="center">
+  <a href="https://g.dev/naveenatgdg">
+    <img src="https://img.shields.io/badge/Google_Developer-Premium_Tier-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Premium Tier" />
+  </a>
+  <a href="https://g.dev/naveenatgdg">
+    <img src="https://img.shields.io/badge/Google_Cloud-Innovator-34A853?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud Innovator" />
+  </a>
+  <a href="https://g.dev/naveenatgdg">
+    <img src="https://img.shields.io/badge/Google_Cloud-Facilitator-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud Facilitator" />
+  </a>
+  <a href="https://www.kaggle.com/naveenkumarme">
+    <img src="https://img.shields.io/badge/Kaggle-Competitor_%26_Contributor-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Profile" />
+  </a>
+  <a href="https://g.dev/naveenatgdg">
+    <img src="https://img.shields.io/badge/GDG-Coimbatore_%26_Cloud_Chennai-EA4335?style=for-the-badge&logo=google-developers&logoColor=white" alt="GDG Member" />
+  </a>
+</div>
+
+  <br><br>
+
+  |  **Cloud Infrastructure & DevSecOps** |  **AI Engineering & Data Mesh** |
+  | :--- | :--- |
+  | [<img src="https://img.shields.io/badge/DevSecOps-Secure_Software_Delivery-00C7B7?style=flat-square&logo=googlecloud&logoColor=white">](https://www.skills.google/public_profiles/bea08153-c983-4c78-8ef6-98fc33d6d7ff/badges/26121186) | [<img src="https://img.shields.io/badge/AI_Agents-ADK_Engineered-34A853?style=flat-square&logo=google-gemini&logoColor=white">](https://www.skills.google/public_profiles/bea08153-c983-4c78-8ef6-98fc33d6d7ff/badges/25923671) |
+  | [<img src="https://img.shields.io/badge/IaC-Terraform_on_GCP-844FBA?style=flat-square&logo=terraform&logoColor=white">](https://www.skills.google/public_profiles/bea08153-c983-4c78-8ef6-98fc33d6d7ff/badges/26076571) | [<img src="https://img.shields.io/badge/Gemini-Enterprise_Apps-4285F4?style=flat-square&logo=google-gemini&logoColor=white">](https://www.skills.google/public_profiles/bea08153-c983-4c78-8ef6-98fc33d6d7ff/badges/25922938) |
+  | [<img src="https://img.shields.io/badge/Data_Warehouse-BigQuery-FF9900?style=flat-square&logo=google-cloud&logoColor=white">](https://www.skills.google/public_profiles/bea08153-c983-4c78-8ef6-98fc33d6d7ff/badges/25926002) | [<img src="https://img.shields.io/badge/Data_Mesh-Knowledge_Catalog-4285F4?style=flat-square&logo=google-cloud&logoColor=white">](https://www.skills.google/public_profiles/bea08153-c983-4c78-8ef6-98fc33d6d7ff/badges/25939341) |
+
+</div>
+
+---
+
+###  Featured Projects
+
+<div align="center">
+  <a href="https://github.com/naveencmy/erode-kural-poc">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=naveencmy&repo=erode-kural-poc&theme=tokyonight&show_owner=true&cache_seconds=0" alt="Erode Kural POC Project" />
+  </a>
+</div>
+
+---
+
+### Tech Stack & Tooling
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,nodejs,express,postgres,firebase,gcp,azure,git,postman,netlify,arduino,go&perline=8" alt="Tech Stack Icons" />
+  </a>
+</div>
+
+---
+
+### GitHub Activity & Analytics
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com/?user=naveencmy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+  <br><br>
+
+ <img src="https://github-readme-stats-fast.vercel.app/api?username=naveencmy&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=naveencmy&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <br><br>
+
+  <a href="https://github.com/naveencmy">
+    <img src="https://raw.githubusercontent.com/naveencmy/naveencmy/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  </a>
+
+</div>
