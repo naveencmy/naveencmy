@@ -99,7 +99,7 @@ I am a **Software Engineer** and **Computer Science student** passionate about b
     <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
   </a>
   <br />
-  <sub>Interactive 3D view: click the graph to rotate, zoom & explore</sub>
+  <sub>click the graph to rotate, zoom & explore</sub>
 </p>
 
 </div>
