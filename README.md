@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="Header Wave" />
+</p>
 <div align="center">
 
   # 💫 Hi there, I'm Naveen Kumar M E
