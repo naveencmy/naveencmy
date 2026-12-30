@@ -95,7 +95,11 @@ I am a **Software Engineer** and **Computer Science student** passionate about b
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=naveencmy&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
   <br><br>
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+  <a href="https://naveencmy.github.io/naveencmy/" target="_blank">
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+  </a>
+  <br />
+  <sub>Interactive 3D view: click the graph to rotate, zoom & explore</sub>
 </p>
 
 </div>
